@@ -10,7 +10,7 @@
 
     body {  
         font-family: Arial, sans-serif;
-       background-image: url("https://i.pinimg.com/originals/49/4c/71/494c71356b0cf3b3acb1e3447e610551.png");
+       background-image: url("IMG/Imagenes/Backgorund.png");
         background-size: cover;
         margin: 0;
         padding: 0;
@@ -31,7 +31,7 @@
         color: rgb(0, 0, 0);  
     }
     header {
-    background-color: var(--Color-marca);
+    background-color: var(--Color-ma rca);
     color: var(--Color-Primario);
     padding: 20px;
     text-align: uppercase;
