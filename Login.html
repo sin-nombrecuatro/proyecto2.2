@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Pagina</title>
+    <link rel="stylesheet" href="Login_style.css">
+</head>
+</html>
+
+<body>
+    <header  >
+    <h1> ATPStore </h1>
+    <nav>
+        <ul>
+            <a href="Index.html">Home</a>
+            <a href="signin.html">Sign in</a>
+        </ul>
+    </nav>
+    <link rel="stylesheet" href="Index_Style.css">
+    </header>
+    <div class="login">
+
+        <h1>Bienvenido a Mi Pagina</h1>
+         <img src="https://media2.giphy.com/media/v1.Y2lkPTZjMDliOTUybHprN2h0OG91eXZiZzRoYmFiZm1sZDh5cTc2eGZ6cHRxZW0zeTRtaiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/IcifS1qG3YFlS/200w.gif" alt="Gif" target="_blank"  >
+       
+        
+         <p>Por favor, complete el siguiente formulario:</p> 
+         <grid>
+    <form action="proyect.html" method="post">
+        <label for="nombre">Nombre:</label>
+        <input type="text" id="nombre" name="nombre" required>
+        <br><br>
+        <label for="email">Correo Electrónico:</label>
+        <input type="email" id="email" name="email" required>
+        <br><br>
+         <label for="Contraseña">Contraseña:</label>
+        <input type="password" id="Contraseña" name="Contraseña" required>
+          <br><br>    
+        <input type="submit" value="Enviar">
+        
+    </form>
+         </grid>
+    
+    </div>
+    
+    <script>
+        document.querySelector('form').addEventListener('submit', function(event) {
+            event.preventDefault(); // Evita que el formulario se envíe automáticamente
+            
+            // Obtén los valores del formulario
+            const nombre = document.getElementById('nombre').value;
+            const email = document.getElementById('email').value;
+            const contraseña = document.getElementById('Contraseña').value;
+            
+            // Redirige a la página proyect.html con los datos como parámetros de consulta
+            window.location.href = `Login.html?nombre=${encodeURIComponent(nombre)}&email=${encodeURIComponent(email)}&contraseña=${encodeURIComponent(contraseña)}`;
+            window.location.href = `index.html?nombre=${encodeURIComponent(nombre)}&email=${encodeURIComponent(email)}&contraseña=${encodeURIComponent(contraseña)}`; // Abre Segunnda.html en una nueva pestaña
+        });
+    </script>
+
+   
+    
+    
+</body>
+</html>

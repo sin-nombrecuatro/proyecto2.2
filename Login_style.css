@@ -1,0 +1,70 @@
+
+:root {
+
+    --Color-marca: #491111;
+    --Color-Primario: #E6E6E6;
+    --Cokor-Secundario: #D9D9D9;   
+    --color-link: #A96464;
+    font-size: 16px;
+}
+
+    body {  
+        font-family: Arial, sans-serif;
+       background-image: url("https://i.pinimg.com/originals/49/4c/71/494c71356b0cf3b3acb1e3447e610551.png");
+        background-size: cover;
+        margin: 0;
+        padding: 0;
+    }
+    
+
+    
+    .login {
+        img {
+            width: 500px;
+            height: auto;
+            align-items: center;
+        }
+        max-width: 600px;
+        margin: 0 auto;
+        padding: 20px;
+        text-align: center; 
+        color: rgb(0, 0, 0);  
+    }
+    header {
+    background-color: var(--Color-marca);
+    color: var(--Color-Primario);
+    padding: 20px;
+    text-align: uppercase;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+
+    h1 {
+        font-size: 2rem;
+        margin: 2px;
+    }
+}
+
+
+nav a {
+    background-color: var(--Color-marca);
+    color: var(--color-link);
+    text-decoration: none;
+    margin: 0 1.5px;
+    padding: 2px;
+    border-radius: 5px;
+    flex-direction: row;
+    font-size: 1.1rem;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 20px;
+    p {
+        margin: 10px 0;
+
+    }
+    border: 1px solid var(--Color-marca);
+}
